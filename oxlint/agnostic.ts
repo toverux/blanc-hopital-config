@@ -194,6 +194,9 @@ export default defineConfig({
     'unicorn/no-array-reduce': 'off',
     'unicorn/no-nested-ternary': 'off',
     'unicorn/no-null': 'off',
+    // The formatter, oxfmt, lowercases hex digits, which this rule wants uppercase, and oxlint's
+    // port takes no option to flip it.
+    'unicorn/number-literal-case': 'off',
     'unicorn/prefer-spread': 'off',
     // Has false positives, and if a dev makes an error, it should be immediately spotted; that is
     // not just a smell.
