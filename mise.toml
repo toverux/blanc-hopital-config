@@ -17,7 +17,9 @@ run = [
 
 [tasks."check"]
 raw = true
-run = ["bun --bun tsc --noEmit", "bun --bun oxfmt", "bun --bun oxlint --fix"]
+# oxlint.config.ts imports the built oxlint/*.js, so the build (which also type-checks) goes first.
+depends = ["build"]
+run = ["bun --bun oxfmt", "bun --bun oxlint --fix"]
 
 [tasks."build"]
 raw = true

@@ -1,12 +1,18 @@
 pre-commit:
   parallel: true
-  commands:
-    tsc:
-      glob: "*.{ts,tsx,js,json}"
-      run: mise exec bun -- bun --bun tsc --noEmit
-    oxlint:
-      glob: "*.{ts,tsx,js,jsx,mjs,cjs}"
-      run: mise exec bun -- bun --bun oxlint --deny-warnings --no-error-on-unmatched-pattern {staged_files}
-    oxfmt:
+  jobs:
+    # oxlint.config.ts imports the built oxlint/*.js, so the build (which also type-checks) goes
+    # first, or oxlint would lint with the previous build's rules.
+    - name: build, then oxlint
+      group:
+        piped: true
+        jobs:
+          - name: build
+            glob: "*.{ts,tsx,js,json}"
+            run: mise run build
+          - name: oxlint
+            glob: "*.{ts,tsx,js,jsx,mjs,cjs}"
+            run: mise exec bun -- bun --bun oxlint --deny-warnings --no-error-on-unmatched-pattern {staged_files}
+    - name: oxfmt
       glob: "*.{ts,tsx,js,jsx,mjs,cjs,json,jsonc,md}"
       run: mise exec bun -- bun --bun oxfmt --check --no-error-on-unmatched-pattern {staged_files}
