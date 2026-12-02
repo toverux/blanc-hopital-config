@@ -52,8 +52,8 @@
     "// We use mise-en-place to manage tasks. See mise.toml for more info.": ""
   },
   "devDependencies": {
-    "@types/bun": "^1.4.0",
-    "lefthook": "^2.1.9",
+    "@types/bun": "^1.4.5",
+    "lefthook": "^2.2.4",
     "oxfmt": "^0.76.0",
     "oxlint": "^1.91.0",
     "oxlint-tsgolint": "^7.0.2006"

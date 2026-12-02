@@ -85,7 +85,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: mise x communique@1.9.0 -- communique generate "$TAG" --github-release
+        run: mise x communique@1.10.0 -- communique generate "$TAG" --github-release
 
       - name: Keep release-please's notes below communique's, or warn
         if: always()
