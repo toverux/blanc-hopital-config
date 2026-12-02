@@ -55,13 +55,13 @@
     "@types/bun": "^1.4.5",
     "lefthook": "^2.2.4",
     "oxfmt": "^0.76.0",
-    "oxlint": "^1.91.0",
-    "oxlint-tsgolint": "^7.0.2006"
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009"
   },
   "optionalDependencies": {
     "oxfmt": "^0.76.0",
-    "oxlint": "^1.91.0",
-    "oxlint-tsgolint": "^7.0.2006",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2"
   }
 }

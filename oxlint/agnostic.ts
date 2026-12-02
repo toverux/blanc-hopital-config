@@ -162,6 +162,10 @@ export default defineConfig({
     // As an actual mistake would be unlikely and harmless, I am disabling this rule.
     'typescript/no-duplicate-type-constituents': 'off',
     'typescript/no-invalid-void-type': 'off',
+    // Fires mostly where the consumer cannot act: libraries that type an options bag or a marker
+    // as a class (Nest's `NestApplicationContextOptions`), and `as` casts to a class type, which
+    // `no-unsafe-type-assertion` below already lets through on purpose.
+    'typescript/no-unsafe-class-instance-assignment': 'off',
     // It targets type narrowing via `as`; the usage of `as` in itself makes it clear enough that
     // there is some type-hacking going on -- but it's too common to use it legitimately still in
     // real-world projects (badly typed libraries, not powerful enough inference, etc.), making this
