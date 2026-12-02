@@ -1,5 +1,22 @@
 # Changelog
 
+## [8.0.0](https://github.com/toverux/blanc-hopital-config/compare/v7.0.0...v8.0.0) (2026-12-02)
+
+
+### ⚠ BREAKING CHANGES
+
+* **oxfmt:** update to oxfmt 0.81
+
+### Features
+
+* **oxfmt:** update to oxfmt 0.81 ([aa428dd](https://github.com/toverux/blanc-hopital-config/commit/aa428dda201ea36366184cecdd51b302c3baf399))
+* **oxlint:** update to oxlint 1.96 and tsgolint 7.0.2009, and turn off the new typescript/no-unsafe-class-instance-assignment ([a28afd3](https://github.com/toverux/blanc-hopital-config/commit/a28afd33b40c72ab82256f5472d9d97d3ae19c7b))
+
+
+### Bug Fixes
+
+* **oxlint:** turn off unicorn/number-literal-case, which demands the hex case oxfmt rewrites ([66088da](https://github.com/toverux/blanc-hopital-config/commit/66088dac1f3fa1a0b72bd527af0b9b551c52259a))
+
 ## [7.0.0](https://github.com/toverux/blanc-hopital-config/compare/v6.0.1...v7.0.0) (2026-11-05)
 
 
