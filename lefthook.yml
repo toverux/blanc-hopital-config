@@ -14,5 +14,5 @@ pre-commit:
             glob: "*.{ts,tsx,js,jsx,mjs,cjs}"
             run: mise exec bun -- bun --bun oxlint --deny-warnings --no-error-on-unmatched-pattern {staged_files}
     - name: oxfmt
-      glob: "*.{ts,tsx,js,jsx,mjs,cjs,json,jsonc,md}"
+      glob: "*.{ts,tsx,js,jsx,mjs,cjs,json,jsonc,md,yml,yaml,toml}"
       run: mise exec bun -- bun --bun oxfmt --check --no-error-on-unmatched-pattern {staged_files}
