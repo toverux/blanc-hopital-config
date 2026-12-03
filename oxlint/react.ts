@@ -10,6 +10,8 @@ export default defineConfig({
     'react/jsx-no-useless-fragment': 'off',
     // Reports the same missing effect dependencies as `react-hooks/exhaustive-deps`, which keeps
     // watching them, so a deliberate exception would cost two suppressions of one finding.
+    // Its extraneous-dependency check goes unwatched, as it mostly flags a value an effect lists on
+    // purpose to re-run on its change.
     'react/exhaustive-effect-dependencies': 'off',
     // Allow tsx files.
     'react/jsx-filename-extension': ['off', { allow: 'as-needed', extensions: ['jsx', 'tsx'] }],
