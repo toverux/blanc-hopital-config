@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.0.1](https://github.com/toverux/blanc-hopital-config/compare/v8.0.0...v8.0.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **oxlint:** turn off react/exhaustive-effect-dependencies, which repeats react-hooks/exhaustive-deps on every effect ([88f6280](https://github.com/toverux/blanc-hopital-config/commit/88f628086397920e86523e42229c7bf362fa8b09))
+
 ## [8.0.0](https://github.com/toverux/blanc-hopital-config/compare/v7.0.0...v8.0.0) (2026-12-02)
 
 
