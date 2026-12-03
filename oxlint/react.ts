@@ -8,6 +8,9 @@ export default defineConfig({
   rules: {
     'react/jsx-boolean-value': ['deny', 'always'],
     'react/jsx-no-useless-fragment': 'off',
+    // Reports the same missing effect dependencies as `react-hooks/exhaustive-deps`, which keeps
+    // watching them, so a deliberate exception would cost two suppressions of one finding.
+    'react/exhaustive-effect-dependencies': 'off',
     // Allow tsx files.
     'react/jsx-filename-extension': ['off', { allow: 'as-needed', extensions: ['jsx', 'tsx'] }],
     // `dangerouslySetInnerHTML` is already clear per se.
